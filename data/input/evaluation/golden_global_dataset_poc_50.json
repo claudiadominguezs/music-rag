@@ -1,0 +1,274 @@
+[
+  {
+    "query": "laid-back soul or R&B song for watching the water at sunset",
+    "query_type": "semantic_scene",
+    "language": "en",
+    "relevant_ids": [
+      "rTVjnBo96Ug"
+    ],
+    "query_id": "global_poc_50_001",
+    "source_query_number": 2,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "Beatles pop song with simple chords and lyrics, good for a beginner",
+    "query_type": "artist_difficulty",
+    "language": "en",
+    "relevant_ids": [
+      "TSpiwK5fig0"
+    ],
+    "query_id": "global_poc_50_002",
+    "source_query_number": 5,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "quiero una canción pop fácil de los Beatles para practicar acordes sencillos",
+    "query_type": "multilingual_artist_difficulty",
+    "language": "es",
+    "relevant_ids": [
+      "TSpiwK5fig0"
+    ],
+    "query_id": "global_poc_50_003",
+    "source_query_number": 6,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "villancico pop moderno para Navidad, alegre y reconocible",
+    "query_type": "multilingual_event_semantic",
+    "language": "es",
+    "relevant_ids": [
+      "aAkMkVFwAoo"
+    ],
+    "query_id": "global_poc_50_004",
+    "source_query_number": 8,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "balada romántica de musical con cambios de compás y armonía exigente",
+    "query_type": "multilingual_structure_semantic",
+    "language": "es",
+    "relevant_ids": [
+      "yfPLh_6ckzI"
+    ],
+    "query_id": "global_poc_50_005",
+    "source_query_number": 10,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "George and Ira Gershwin jazz standard for a foggy city morning",
+    "query_type": "artist_scene",
+    "language": "en",
+    "relevant_ids": [
+      "IfpzUTjBM88"
+    ],
+    "query_id": "global_poc_50_006",
+    "source_query_number": 14,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "classic jazz songs with sophisticated harmony and many chord changes",
+    "query_type": "broad_harmonic_complexity",
+    "language": "en",
+    "relevant_ids": [
+      "IfpzUTjBM88",
+      "q45Ul5d3GA8",
+      "e41IyhJVCJ8",
+      "kl0DehwApzE",
+      "kxeS7ntdh9A"
+    ],
+    "query_id": "global_poc_50_007",
+    "source_query_number": 16,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "romantic jazz ballads for a rainy evening",
+    "query_type": "broad_semantic_mood",
+    "language": "en",
+    "relevant_ids": [
+      "fHjZQb-kGek",
+      "6U2YMHY6WNc",
+      "vRB0IZ6zQ_w",
+      "e41IyhJVCJ8",
+      "kl0DehwApzE"
+    ],
+    "query_id": "global_poc_50_008",
+    "source_query_number": 19,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "easy gospel or religious waltz about peace in the valley",
+    "query_type": "genre_difficulty_meter",
+    "language": "en",
+    "relevant_ids": [
+      "7TUFoHrqI0Q"
+    ],
+    "query_id": "global_poc_50_009",
+    "source_query_number": 25,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "himnos religiosos tranquilos para tocar en una iglesia",
+    "query_type": "multilingual_genre_use_case",
+    "language": "es",
+    "relevant_ids": [
+      "7TUFoHrqI0Q",
+      "7q4ekMU939U"
+    ],
+    "query_id": "global_poc_50_010",
+    "source_query_number": 26,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "religious songs in simple or moderate difficulty with lyrics",
+    "query_type": "genre_difficulty_filter",
+    "language": "en",
+    "relevant_ids": [
+      "7TUFoHrqI0Q",
+      "7q4ekMU939U"
+    ],
+    "query_id": "global_poc_50_011",
+    "source_query_number": 28,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "easy country line-dance hit with only two chords",
+    "query_type": "genre_difficulty_structure",
+    "language": "en",
+    "relevant_ids": [
+      "QOn24oRtJMQ"
+    ],
+    "query_id": "global_poc_50_012",
+    "source_query_number": 31,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "country canciones fáciles en 4/4 con letra para principiantes",
+    "query_type": "multilingual_genre_difficulty_filter",
+    "language": "es",
+    "relevant_ids": [
+      "QOn24oRtJMQ",
+      "X1kwFJVAH94"
+    ],
+    "query_id": "global_poc_50_013",
+    "source_query_number": 32,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "country ballads with simple harmony and lyrics",
+    "query_type": "broad_genre_harmony",
+    "language": "en",
+    "relevant_ids": [
+      "ZxEZaUvEbAo",
+      "QOn24oRtJMQ",
+      "GpBEBV1wkq4",
+      "X1kwFJVAH94"
+    ],
+    "query_id": "global_poc_50_014",
+    "source_query_number": 34,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "celebratory pop or soul songs for a wedding reception",
+    "query_type": "broad_event_semantic",
+    "language": "en",
+    "relevant_ids": [
+      "ABfQuZqq8wg",
+      "KQXY8zwQgmc",
+      "aAkMkVFwAoo"
+    ],
+    "query_id": "global_poc_50_015",
+    "source_query_number": 40,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "classical pieces in 3/4 with an elegant theatre or operetta feeling",
+    "query_type": "broad_genre_meter_semantic",
+    "language": "en",
+    "relevant_ids": [
+      "kd4qV8UaKJU",
+      "d7APZK6gi0Q"
+    ],
+    "query_id": "global_poc_50_016",
+    "source_query_number": 45,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "romantic theatre songs in 3/4 or waltz feel",
+    "query_type": "semantic_meter",
+    "language": "en",
+    "relevant_ids": [
+      "kd4qV8UaKJU",
+      "d7APZK6gi0Q",
+      "yfPLh_6ckzI"
+    ],
+    "query_id": "global_poc_50_017",
+    "source_query_number": 47,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "simple easy pop songs in 4/4 with lyrics",
+    "query_type": "genre_difficulty_meter_filter",
+    "language": "en",
+    "relevant_ids": [
+      "1fgnEDi7bq0",
+      "PSxwqBJLU8A",
+      "TSpiwK5fig0"
+    ],
+    "query_id": "global_poc_50_018",
+    "source_query_number": 50,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "instrumentales sin letra para practicar lectura musical",
+    "query_type": "multilingual_has_lyrics_filter",
+    "language": "es",
+    "relevant_ids": [
+      "kd4qV8UaKJU",
+      "zQqHCb16MNg",
+      "YbE7jf_Hp5w",
+      "ABfQuZqq8wg",
+      "rN0ww1OzEoY",
+      "-488UORrfJ0"
+    ],
+    "query_id": "global_poc_50_019",
+    "source_query_number": 56,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  },
+  {
+    "query": "easy pieces with lyrics and repeats for classroom singing",
+    "query_type": "difficulty_lyrics_repeats_filter",
+    "language": "en",
+    "relevant_ids": [
+      "7TUFoHrqI0Q",
+      "1fgnEDi7bq0",
+      "QOn24oRtJMQ",
+      "GpBEBV1wkq4",
+      "PSxwqBJLU8A",
+      "X1kwFJVAH94",
+      "TSpiwK5fig0"
+    ],
+    "query_id": "global_poc_50_020",
+    "source_query_number": 64,
+    "source_dataset": "golden_retrieval_dataset.json",
+    "evaluation_scope": "global_piece"
+  }
+]

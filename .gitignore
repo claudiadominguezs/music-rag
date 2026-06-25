@@ -1,0 +1,42 @@
+# Python environments and cache
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Secrets and local IDE configuration
+.env
+.idea/
+.vscode/
+
+# Node.js dependencies
+node_modules/
+
+# Local Elasticsearch runtime and model weights
+elastic-start-local/
+weights_clamp3_*.pth
+
+# Generated or machine-specific material
+data/output/clamp3/
+data/output/chunks/
+data/output/evaluation/
+data/output/midi/
+data/output/rendered_scores/
+data/output/rendered_scores_paged/
+data/output/reports/
+
+# Keep only the reproducibility artefacts selected for the repository.
+data/input/evaluation/*
+!data/input/evaluation/golden_retrieval_dataset_v2.json
+!data/input/evaluation/golden_generation_dataset_v2.json
+!data/input/evaluation/golden_chunk_dataset_poc_50.json
+!data/input/evaluation/golden_global_dataset_poc_50.json
+
+data/input/reduced/*
+!data/input/reduced/dataset_reduced_50_items.jsonl
+
+data/output/enriched/*
+!data/output/enriched/all_wikimt-x-difficulty-enriched.jsonl

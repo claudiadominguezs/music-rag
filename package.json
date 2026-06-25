@@ -1,0 +1,15 @@
+{
+  "name": "music-rag-tfg",
+  "version": "1.0.0",
+  "description": "Music RAG system for natural-language sheet music retrieval.",
+  "keywords": ["rag", "music", "elasticsearch", "sheet-music"],
+  "author": "Claudia Dominguez Sanchez",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "abcjs": "^6.6.3",
+    "jsdom": "^29.1.1",
+    "puppeteer": "^24.42.0",
+    "sharp": "^0.34.5"
+  }
+}

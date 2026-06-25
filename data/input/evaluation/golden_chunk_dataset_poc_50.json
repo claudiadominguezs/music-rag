@@ -1,0 +1,346 @@
+[
+  {
+    "query_id": "chunk_poc_en_001",
+    "language": "en",
+    "query_type": "local_rhythm",
+    "query": "Find a fragment with many triplets.",
+    "relevant_chunk_ids": [
+      "yDE0tu11ki8_chunk_001",
+      "yDE0tu11ki8_chunk_002",
+      "6U2YMHY6WNc_chunk_002",
+      "6xQxN5Sxndc_chunk_001"
+    ],
+    "relevant_parent_ids": [
+      "yDE0tu11ki8",
+      "6U2YMHY6WNc",
+      "6xQxN5Sxndc"
+    ],
+    "reason": "All relevant chunks have at least five detected triplets."
+  },
+  {
+    "query_id": "chunk_poc_es_001",
+    "language": "es",
+    "query_type": "local_rhythm",
+    "query": "Busca un fragmento con muchos tresillos.",
+    "relevant_chunk_ids": [
+      "yDE0tu11ki8_chunk_001",
+      "yDE0tu11ki8_chunk_002",
+      "6U2YMHY6WNc_chunk_002",
+      "6xQxN5Sxndc_chunk_001"
+    ],
+    "relevant_parent_ids": [
+      "yDE0tu11ki8",
+      "6U2YMHY6WNc",
+      "6xQxN5Sxndc"
+    ],
+    "reason": "Todos los chunks relevantes tienen al menos cinco tresillos detectados."
+  },
+  {
+    "query_id": "chunk_poc_en_002",
+    "language": "en",
+    "query_type": "local_accidentals",
+    "query": "Find a fragment with many accidentals.",
+    "relevant_chunk_ids": [
+      "e41IyhJVCJ8_chunk_001",
+      "e41IyhJVCJ8_chunk_002",
+      "1bgFkeDLpSI_chunk_002",
+      "ABfQuZqq8wg_chunk_004",
+      "rN0ww1OzEoY_chunk_001",
+      "rN0ww1OzEoY_chunk_002"
+    ],
+    "relevant_parent_ids": [
+      "e41IyhJVCJ8",
+      "1bgFkeDLpSI",
+      "ABfQuZqq8wg",
+      "rN0ww1OzEoY"
+    ],
+    "reason": "All relevant chunks have at least 100 accidentals."
+  },
+  {
+    "query_id": "chunk_poc_es_002",
+    "language": "es",
+    "query_type": "local_accidentals",
+    "query": "Busca un fragmento con muchas alteraciones.",
+    "relevant_chunk_ids": [
+      "e41IyhJVCJ8_chunk_001",
+      "e41IyhJVCJ8_chunk_002",
+      "1bgFkeDLpSI_chunk_002",
+      "ABfQuZqq8wg_chunk_004",
+      "rN0ww1OzEoY_chunk_001",
+      "rN0ww1OzEoY_chunk_002"
+    ],
+    "relevant_parent_ids": [
+      "e41IyhJVCJ8",
+      "1bgFkeDLpSI",
+      "ABfQuZqq8wg",
+      "rN0ww1OzEoY"
+    ],
+    "reason": "Todos los chunks relevantes tienen al menos 100 alteraciones."
+  },
+  {
+    "query_id": "chunk_poc_en_003",
+    "language": "en",
+    "query_type": "local_harmony",
+    "query": "Find a fragment with a large harmonic vocabulary.",
+    "relevant_chunk_ids": [
+      "e41IyhJVCJ8_chunk_001",
+      "e41IyhJVCJ8_chunk_002",
+      "kl0DehwApzE_chunk_002",
+      "ABfQuZqq8wg_chunk_002"
+    ],
+    "relevant_parent_ids": [
+      "e41IyhJVCJ8",
+      "kl0DehwApzE",
+      "ABfQuZqq8wg"
+    ],
+    "reason": "All relevant chunks have at least 20 unique chord symbols."
+  },
+  {
+    "query_id": "chunk_poc_es_003",
+    "language": "es",
+    "query_type": "local_harmony",
+    "query": "Busca un fragmento con vocabulario armónico amplio.",
+    "relevant_chunk_ids": [
+      "e41IyhJVCJ8_chunk_001",
+      "e41IyhJVCJ8_chunk_002",
+      "kl0DehwApzE_chunk_002",
+      "ABfQuZqq8wg_chunk_002"
+    ],
+    "relevant_parent_ids": [
+      "e41IyhJVCJ8",
+      "kl0DehwApzE",
+      "ABfQuZqq8wg"
+    ],
+    "reason": "Todos los chunks relevantes tienen al menos 20 acordes distintos."
+  },
+  {
+    "query_id": "chunk_poc_en_004",
+    "language": "en",
+    "query_type": "local_chord_density",
+    "query": "Find a fragment with very dense chords.",
+    "relevant_chunk_ids": [
+      "1bgFkeDLpSI_chunk_001",
+      "7q4ekMU939U_chunk_001",
+      "yfPLh_6ckzI_chunk_003",
+      "yfPLh_6ckzI_chunk_004"
+    ],
+    "relevant_parent_ids": [
+      "1bgFkeDLpSI",
+      "7q4ekMU939U",
+      "yfPLh_6ckzI"
+    ],
+    "reason": "All relevant chunks have chord density greater than or equal to 2.0."
+  },
+  {
+    "query_id": "chunk_poc_es_004",
+    "language": "es",
+    "query_type": "local_chord_density",
+    "query": "Busca un fragmento con acordes muy densos.",
+    "relevant_chunk_ids": [
+      "1bgFkeDLpSI_chunk_001",
+      "7q4ekMU939U_chunk_001",
+      "yfPLh_6ckzI_chunk_003",
+      "yfPLh_6ckzI_chunk_004"
+    ],
+    "relevant_parent_ids": [
+      "1bgFkeDLpSI",
+      "7q4ekMU939U",
+      "yfPLh_6ckzI"
+    ],
+    "reason": "Todos los chunks relevantes tienen densidad de acordes mayor o igual que 2.0."
+  },
+  {
+    "query_id": "chunk_poc_en_005",
+    "language": "en",
+    "query_type": "local_note_density",
+    "query": "Find a fragment with high note density.",
+    "relevant_chunk_ids": [
+      "rN0ww1OzEoY_chunk_001",
+      "rN0ww1OzEoY_chunk_002"
+    ],
+    "relevant_parent_ids": [
+      "rN0ww1OzEoY"
+    ],
+    "reason": "Both relevant chunks have note density greater than or equal to 8.0."
+  },
+  {
+    "query_id": "chunk_poc_es_005",
+    "language": "es",
+    "query_type": "local_note_density",
+    "query": "Busca un fragmento con alta densidad de notas.",
+    "relevant_chunk_ids": [
+      "rN0ww1OzEoY_chunk_001",
+      "rN0ww1OzEoY_chunk_002"
+    ],
+    "relevant_parent_ids": [
+      "rN0ww1OzEoY"
+    ],
+    "reason": "Ambos chunks relevantes tienen densidad de notas mayor o igual que 8.0."
+  },
+  {
+    "query_id": "chunk_poc_en_006",
+    "language": "en",
+    "query_type": "local_meter_change",
+    "query": "Find a fragment with meter changes.",
+    "relevant_chunk_ids": [
+      "yfPLh_6ckzI_chunk_001",
+      "yfPLh_6ckzI_chunk_002",
+      "yfPLh_6ckzI_chunk_003",
+      "yfPLh_6ckzI_chunk_004"
+    ],
+    "relevant_parent_ids": [
+      "yfPLh_6ckzI"
+    ],
+    "reason": "All relevant chunks contain detected meter changes."
+  },
+  {
+    "query_id": "chunk_poc_es_006",
+    "language": "es",
+    "query_type": "local_meter_change",
+    "query": "Busca un fragmento con cambios de compás.",
+    "relevant_chunk_ids": [
+      "yfPLh_6ckzI_chunk_001",
+      "yfPLh_6ckzI_chunk_002",
+      "yfPLh_6ckzI_chunk_003",
+      "yfPLh_6ckzI_chunk_004"
+    ],
+    "relevant_parent_ids": [
+      "yfPLh_6ckzI"
+    ],
+    "reason": "Todos los chunks relevantes contienen cambios de compás detectados."
+  },
+  {
+    "query_id": "chunk_poc_en_007",
+    "language": "en",
+    "query_type": "local_key_change",
+    "query": "Find a fragment with key changes.",
+    "relevant_chunk_ids": [
+      "ABfQuZqq8wg_chunk_002",
+      "ABfQuZqq8wg_chunk_004",
+      "xdRIDS6UmYU_chunk_003",
+      "xdRIDS6UmYU_chunk_004"
+    ],
+    "relevant_parent_ids": [
+      "ABfQuZqq8wg",
+      "xdRIDS6UmYU"
+    ],
+    "reason": "All relevant chunks contain detected key changes."
+  },
+  {
+    "query_id": "chunk_poc_es_007",
+    "language": "es",
+    "query_type": "local_key_change",
+    "query": "Busca un fragmento con cambios de tonalidad.",
+    "relevant_chunk_ids": [
+      "ABfQuZqq8wg_chunk_002",
+      "ABfQuZqq8wg_chunk_004",
+      "xdRIDS6UmYU_chunk_003",
+      "xdRIDS6UmYU_chunk_004"
+    ],
+    "relevant_parent_ids": [
+      "ABfQuZqq8wg",
+      "xdRIDS6UmYU"
+    ],
+    "reason": "Todos los chunks relevantes contienen cambios de tonalidad detectados."
+  },
+  {
+    "query_id": "chunk_poc_en_008",
+    "language": "en",
+    "query_type": "local_repetition",
+    "query": "Find a fragment with repeated sections.",
+    "relevant_chunk_ids": [
+      "rTVjnBo96Ug_chunk_002",
+      "lVrELhxOFnM_chunk_002",
+      "BGGW046f4RE_chunk_004"
+    ],
+    "relevant_parent_ids": [
+      "rTVjnBo96Ug",
+      "lVrELhxOFnM",
+      "BGGW046f4RE"
+    ],
+    "reason": "All relevant chunks have repeat count greater than or equal to 2."
+  },
+  {
+    "query_id": "chunk_poc_es_008",
+    "language": "es",
+    "query_type": "local_repetition",
+    "query": "Busca un fragmento con secciones repetidas.",
+    "relevant_chunk_ids": [
+      "rTVjnBo96Ug_chunk_002",
+      "lVrELhxOFnM_chunk_002",
+      "BGGW046f4RE_chunk_004"
+    ],
+    "relevant_parent_ids": [
+      "rTVjnBo96Ug",
+      "lVrELhxOFnM",
+      "BGGW046f4RE"
+    ],
+    "reason": "Todos los chunks relevantes tienen al menos dos repeticiones."
+  },
+  {
+    "query_id": "chunk_poc_en_009",
+    "language": "en",
+    "query_type": "local_meter_key",
+    "query": "Find a fragment in 3/4 and C major.",
+    "relevant_chunk_ids": [
+      "7TUFoHrqI0Q_chunk_001",
+      "7TUFoHrqI0Q_chunk_002"
+    ],
+    "relevant_parent_ids": [
+      "7TUFoHrqI0Q"
+    ],
+    "reason": "Both relevant chunks are in 3/4 and C."
+  },
+  {
+    "query_id": "chunk_poc_es_009",
+    "language": "es",
+    "query_type": "local_meter_key",
+    "query": "Busca un fragmento en 3/4 y Do mayor.",
+    "relevant_chunk_ids": [
+      "7TUFoHrqI0Q_chunk_001",
+      "7TUFoHrqI0Q_chunk_002"
+    ],
+    "relevant_parent_ids": [
+      "7TUFoHrqI0Q"
+    ],
+    "reason": "Ambos chunks relevantes están en 3/4 y C."
+  },
+  {
+    "query_id": "chunk_poc_en_010",
+    "language": "en",
+    "query_type": "local_meter_accidentals",
+    "query": "Find a fragment in 2/2 with many accidentals.",
+    "relevant_chunk_ids": [
+      "q45Ul5d3GA8_chunk_001",
+      "q45Ul5d3GA8_chunk_002",
+      "q45Ul5d3GA8_chunk_003",
+      "q45Ul5d3GA8_chunk_004",
+      "kl0DehwApzE_chunk_001",
+      "kl0DehwApzE_chunk_002"
+    ],
+    "relevant_parent_ids": [
+      "q45Ul5d3GA8",
+      "kl0DehwApzE"
+    ],
+    "reason": "All relevant chunks are in 2/2 and have at least 49 accidentals."
+  },
+  {
+    "query_id": "chunk_poc_es_010",
+    "language": "es",
+    "query_type": "local_meter_accidentals",
+    "query": "Busca un fragmento en 2/2 con muchas alteraciones.",
+    "relevant_chunk_ids": [
+      "q45Ul5d3GA8_chunk_001",
+      "q45Ul5d3GA8_chunk_002",
+      "q45Ul5d3GA8_chunk_003",
+      "q45Ul5d3GA8_chunk_004",
+      "kl0DehwApzE_chunk_001",
+      "kl0DehwApzE_chunk_002"
+    ],
+    "relevant_parent_ids": [
+      "q45Ul5d3GA8",
+      "kl0DehwApzE"
+    ],
+    "reason": "Todos los chunks relevantes están en 2/2 y tienen al menos 49 alteraciones."
+  }
+]

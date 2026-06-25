@@ -1,0 +1,666 @@
+[
+  {
+    "query": "Recommend a reflective song for sitting by the water at sunset",
+    "query_type": "semantic_mood_scene",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: (Sittin' On) The Dock of the Bay by Otis Redding, Steve Cropper (genre: R&B, difficulty: intermediate, key: G, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "rTVjnBo96Ug"
+    ]
+  },
+  {
+    "query": "Find a romantic jazz piece for a rainy evening in a small cafe",
+    "query_type": "semantic_mood_scene",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Garden In The Rain by Carroll Gibbons, James Dyrenforth (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: short); A Lovely Way To Spend An Evening by Jimmy McHugh, Harold Adamson (genre: Jazz, difficulty: intermediate, key: F, meter: 4/4, length: medium); A Kiss To Build A Dream On by Harry Ruby, Oscar Hammerstein II, Bert Kalmar (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: medium); A Sunday Kind Of Love by Anita Leonard, Barbara Belle, Louis Prima, Stan Rhodes (genre: Jazz, difficulty: upper_intermediate, key: F, meter: 2/2, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "ycFF3kSkiIE",
+      "6U2YMHY6WNc",
+      "fHjZQb-kGek",
+      "kl0DehwApzE"
+    ]
+  },
+  {
+    "query": "I need something dreamy and warm for a beach scene at dusk",
+    "query_type": "semantic_mood_scene",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Dreamer's Holiday by Mabel Wayne, Kim Gannon (genre: Jazz, difficulty: upper_intermediate, key: Bb, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "QckFcMqdYzw"
+    ]
+  },
+  {
+    "query": "Quiero una pieza nostálgica para una escena de lluvia junto a una ventana",
+    "query_type": "semantic_mood_scene",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: (There's) Always Something There To Remind Me by Burt Bacharach, Hal David (genre: Pop, difficulty: intermediate, key: C, meter: 2/2, length: medium); (Now And Then There's) A Fool Such As I by Bill Trader (genre: Pop, difficulty: intermediate, key: C, meter: 4/4, length: medium); A Garden In The Rain by Carroll Gibbons, James Dyrenforth (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "lVrELhxOFnM",
+      "-unOfZiTM_0",
+      "ycFF3kSkiIE"
+    ]
+  },
+  {
+    "query": "Busco música alegre para una fiesta familiar o una celebración",
+    "query_type": "semantic_mood_scene",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: Ain't No Mountain High Enough by Nickolas Ashford, Valerie Simpson (genre: Pop, difficulty: upper_intermediate, key: D, meter: 4/4, length: medium); All I Want For Christmas Is You by Mariah Carey, Walter Afanasieff (genre: Pop, difficulty: upper_intermediate, key: G, meter: 4/4, length: long); Achy Breaky Heart by Don von Tress (genre: Country, difficulty: easy, key: A, meter: 4/4, length: medium); Ai Se Eu Te Pego by Aline da Fonseca, Amanda Teixeira, Antonio Cerqueira, Karine Vinagre, Sharon Arcoverde (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "ABfQuZqq8wg",
+      "aAkMkVFwAoo",
+      "QOn24oRtJMQ",
+      "hcm55lU9knw"
+    ]
+  },
+  {
+    "query": "Necesito una canción tranquila para recordar a alguien con cariño",
+    "query_type": "semantic_mood_scene",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: (Remember Me) I'm The One Who Loves You by Stuart Hamblen (genre: Country, difficulty: intermediate, key: F, meter: 4/4, length: medium); (Now And Then There's) A Fool Such As I by Bill Trader (genre: Pop, difficulty: intermediate, key: C, meter: 4/4, length: medium); A Ship Without A Sail by Richard Rodgers, Lorenz Hart (genre: Jazz, difficulty: upper_intermediate, key: Eb, meter: 4/4, length: long). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "5aXZNSzUkQA",
+      "-unOfZiTM_0",
+      "vRB0IZ6zQ_w"
+    ]
+  },
+  {
+    "query": "Find an easy early Beatles pop song in 4/4 for practicing basic chords",
+    "query_type": "difficulty_use_case",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "TSpiwK5fig0"
+    ]
+  },
+  {
+    "query": "Recommend a beginner country lead sheet with very simple harmony or very few chord symbols",
+    "query_type": "difficulty_use_case",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Teardrop On A Rose by Hank Williams (genre: Country, difficulty: beginner, key: C, meter: 4/4, length: medium); Achy Breaky Heart by Don von Tress (genre: Country, difficulty: easy, key: A, meter: 4/4, length: medium); All I Have To Offer You Is Me by Dallas Frazier, Al Owens (genre: Country, difficulty: easy, key: F, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "ZxEZaUvEbAo",
+      "QOn24oRtJMQ",
+      "X1kwFJVAH94"
+    ]
+  },
+  {
+    "query": "Find a simple 4/4 pop song with few chords and a singable melody for a first practice session",
+    "query_type": "difficulty_use_case",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Teenager in Love by Doc Pomus, Mort Shuman (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short); A World Of Our Own by Tom Springfield (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "1fgnEDi7bq0",
+      "PSxwqBJLU8A",
+      "TSpiwK5fig0"
+    ]
+  },
+  {
+    "query": "Quiero una canción pop sencilla de los Beatles en 4/4 para practicar acordes básicos",
+    "query_type": "difficulty_use_case",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "TSpiwK5fig0"
+    ]
+  },
+  {
+    "query": "Busco una canción country muy sencilla para principiantes, con armonía simple o muy pocos acordes",
+    "query_type": "difficulty_use_case",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: A Teardrop On A Rose by Hank Williams (genre: Country, difficulty: beginner, key: C, meter: 4/4, length: medium); Achy Breaky Heart by Don von Tress (genre: Country, difficulty: easy, key: A, meter: 4/4, length: medium); All I Have To Offer You Is Me by Dallas Frazier, Al Owens (genre: Country, difficulty: easy, key: F, meter: 4/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "ZxEZaUvEbAo",
+      "QOn24oRtJMQ",
+      "X1kwFJVAH94"
+    ]
+  },
+  {
+    "query": "Necesito una canción pop sencilla en 4/4, con pocos acordes y melodía fácil de cantar, para una primera clase",
+    "query_type": "difficulty_use_case",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: A Teenager in Love by Doc Pomus, Mort Shuman (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short); A World Of Our Own by Tom Springfield (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "1fgnEDi7bq0",
+      "PSxwqBJLU8A",
+      "TSpiwK5fig0"
+    ]
+  },
+  {
+    "query": "Find a lead sheet in 6/8 with a relaxed blues feel",
+    "query_type": "structural_constraints",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: All Blues by Miles Davis (genre: Jazz, difficulty: intermediate, key: C, meter: 6/8, length: short). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "-488UORrfJ0"
+    ]
+  },
+  {
+    "query": "Recommend expressive 3/4 lead sheets with a lyrical, theatrical, or rhythmic character",
+    "query_type": "structural_constraints",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: (There'll be) Peace in the Valley by Thomas A. Dorsey (genre: Religious, difficulty: easy, key: C, meter: 3/4, length: medium); (You Make Me Feel Like) A Natural Woman by Gerry Goffin, Carole King, Jerry Wexler (genre: R&B, difficulty: intermediate, key: A, meter: 3/4, length: medium); A Little Night Music by Stephen Sondheim (genre: Classical, difficulty: upper_intermediate, key: Db, meter: 3/4, length: medium); A Wonderful Guy by Richard Rodgers, Oscar Hammerstein II (genre: Pop, difficulty: upper_intermediate, key: D, meter: 3/4, length: long); Afro Blue by Mongo Santamaria (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 3/4, length: long). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "7TUFoHrqI0Q",
+      "KQXY8zwQgmc",
+      "kd4qV8UaKJU",
+      "d7APZK6gi0Q",
+      "YbE7jf_Hp5w"
+    ]
+  },
+  {
+    "query": "Find a short lead sheet under about twenty measures that is useful as compact practice material",
+    "query_type": "structural_constraints",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Little Bitty Tear by Hank Cochran (genre: Country, difficulty: intermediate, key: C, meter: 4/4, length: medium); Abide With Me by William Henry Monk, Henry Francis Lyte (genre: Religious, difficulty: intermediate, key: C, meter: 4/4, length: medium); Ah! Sweet Mystery Of Life by Victor Herbert, Rida Johnson Young (genre: Classical, difficulty: intermediate, key: Bb, meter: 4/4, length: medium); All Blues by Miles Davis (genre: Jazz, difficulty: intermediate, key: C, meter: 6/8, length: short). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "F6QRuC4XekE",
+      "7q4ekMU939U",
+      "24oSYu71r7c",
+      "-488UORrfJ0"
+    ]
+  },
+  {
+    "query": "Quiero una pieza en 6/8 con sensación de blues relajado",
+    "query_type": "structural_constraints",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: All Blues by Miles Davis (genre: Jazz, difficulty: intermediate, key: C, meter: 6/8, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "-488UORrfJ0"
+    ]
+  },
+  {
+    "query": "Busco partituras en 3/4 con carácter expresivo, lírico, teatral o rítmico",
+    "query_type": "structural_constraints",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: (There'll be) Peace in the Valley by Thomas A. Dorsey (genre: Religious, difficulty: easy, key: C, meter: 3/4, length: medium); (You Make Me Feel Like) A Natural Woman by Gerry Goffin, Carole King, Jerry Wexler (genre: R&B, difficulty: intermediate, key: A, meter: 3/4, length: medium); A Little Night Music by Stephen Sondheim (genre: Classical, difficulty: upper_intermediate, key: Db, meter: 3/4, length: medium); A Wonderful Guy by Richard Rodgers, Oscar Hammerstein II (genre: Pop, difficulty: upper_intermediate, key: D, meter: 3/4, length: long); Afro Blue by Mongo Santamaria (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 3/4, length: long). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "7TUFoHrqI0Q",
+      "KQXY8zwQgmc",
+      "kd4qV8UaKJU",
+      "d7APZK6gi0Q",
+      "YbE7jf_Hp5w"
+    ]
+  },
+  {
+    "query": "Necesito una partitura corta, de menos de veinte compases, que sea útil para practicar",
+    "query_type": "structural_constraints",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: A Little Bitty Tear by Hank Cochran (genre: Country, difficulty: intermediate, key: C, meter: 4/4, length: medium); Abide With Me by William Henry Monk, Henry Francis Lyte (genre: Religious, difficulty: intermediate, key: C, meter: 4/4, length: medium); Ah! Sweet Mystery Of Life by Victor Herbert, Rida Johnson Young (genre: Classical, difficulty: intermediate, key: Bb, meter: 4/4, length: medium); All Blues by Miles Davis (genre: Jazz, difficulty: intermediate, key: C, meter: 6/8, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "F6QRuC4XekE",
+      "7q4ekMU939U",
+      "24oSYu71r7c",
+      "-488UORrfJ0"
+    ]
+  },
+  {
+    "query": "Recommend a bebop jazz standard with a North African influence",
+    "query_type": "genre_style",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Night In Tunisia by Dizzy Gillespie, Jon Hendricks (genre: Jazz, difficulty: upper_intermediate, key: F, meter: 4/4, length: short). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "6xQxN5Sxndc"
+    ]
+  },
+  {
+    "query": "Find a classic fast swing jazz instrumental with clarinet and guitar energy",
+    "query_type": "genre_style",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: Air Mail Special by Benny Goodman, Charlie Christian (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 4/4, length: short). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "rN0ww1OzEoY"
+    ]
+  },
+  {
+    "query": "Recommend a baroque-pop rock song with a haunting organ sound",
+    "query_type": "genre_style",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Whiter Shade of Pale by Gary Brooker, Keith Reid (genre: Rock, difficulty: intermediate, key: C, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "nKKMMJAc-bk"
+    ]
+  },
+  {
+    "query": "Busco un estándar de jazz bebop con influencia norteafricana",
+    "query_type": "genre_style",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: A Night In Tunisia by Dizzy Gillespie, Jon Hendricks (genre: Jazz, difficulty: upper_intermediate, key: F, meter: 4/4, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "6xQxN5Sxndc"
+    ]
+  },
+  {
+    "query": "Quiero jazz swing rápido e instrumental con energía de club clásico",
+    "query_type": "genre_style",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: Air Mail Special by Benny Goodman, Charlie Christian (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 4/4, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "rN0ww1OzEoY"
+    ]
+  },
+  {
+    "query": "Recomiéndame rock con ambiente barroco, órgano destacado y tono melancólico",
+    "query_type": "genre_style",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: A Whiter Shade of Pale by Gary Brooker, Keith Reid (genre: Rock, difficulty: intermediate, key: C, meter: 4/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "nKKMMJAc-bk"
+    ]
+  },
+  {
+    "query": "Find an easy gospel waltz with lyrics for a peaceful service",
+    "query_type": "hybrid_constraints",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: (There'll be) Peace in the Valley by Thomas A. Dorsey (genre: Religious, difficulty: easy, key: C, meter: 3/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "7TUFoHrqI0Q"
+    ]
+  },
+  {
+    "query": "Recommend an upper-intermediate jazz standard in a flat key with rich harmony",
+    "query_type": "hybrid_constraints",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Gal In Calico by Arthur Schwartz, Leo Robin (genre: Jazz, difficulty: upper_intermediate, key: Eb, meter: 2/2, length: long); A Ship Without A Sail by Richard Rodgers, Lorenz Hart (genre: Jazz, difficulty: upper_intermediate, key: Eb, meter: 4/4, length: long); A Sleepin' Bee by Harold Arlen, Truman Capote (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 4/4, length: medium); Afro Blue by Mongo Santamaria (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 3/4, length: long); Air Mail Special by Benny Goodman, Charlie Christian (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 4/4, length: short). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "q45Ul5d3GA8",
+      "vRB0IZ6zQ_w",
+      "e41IyhJVCJ8",
+      "YbE7jf_Hp5w",
+      "rN0ww1OzEoY"
+    ]
+  },
+  {
+    "query": "Find a medium-to-long pop, R&B, or musical-theatre lead sheet with lyrics and intermediate to upper-intermediate difficulty",
+    "query_type": "hybrid_constraints",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: (You Make Me Feel Like) A Natural Woman by Gerry Goffin, Carole King, Jerry Wexler (genre: R&B, difficulty: intermediate, key: A, meter: 3/4, length: medium); A Little Bit More by Bobby Gosh (genre: Pop, difficulty: intermediate, key: A, meter: 4/4, length: long); A Sweet Old Fashioned Girl by Bob Merrill (genre: Pop, difficulty: intermediate, key: Bb, meter: 4/4, length: long); A Wonderful Guy by Richard Rodgers, Oscar Hammerstein II (genre: Pop, difficulty: upper_intermediate, key: D, meter: 3/4, length: long); All I Do Is Dream Of You by Nacio Herb Brown, Arthur Freed (genre: Pop, difficulty: upper_intermediate, key: C, meter: 4/4, length: long); All I Want For Christmas Is You by Mariah Carey, Walter Afanasieff (genre: Pop, difficulty: upper_intermediate, key: G, meter: 4/4, length: long). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "KQXY8zwQgmc",
+      "BGGW046f4RE",
+      "j911ZyketGI",
+      "d7APZK6gi0Q",
+      "xdRIDS6UmYU",
+      "aAkMkVFwAoo"
+    ]
+  },
+  {
+    "query": "Busco un vals religioso fácil con letra para una ceremonia tranquila",
+    "query_type": "hybrid_constraints",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: (There'll be) Peace in the Valley by Thomas A. Dorsey (genre: Religious, difficulty: easy, key: C, meter: 3/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "7TUFoHrqI0Q"
+    ]
+  },
+  {
+    "query": "Quiero jazz de dificultad alta en tonalidad con bemoles y armonía rica",
+    "query_type": "hybrid_constraints",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: A Gal In Calico by Arthur Schwartz, Leo Robin (genre: Jazz, difficulty: upper_intermediate, key: Eb, meter: 2/2, length: long); A Ship Without A Sail by Richard Rodgers, Lorenz Hart (genre: Jazz, difficulty: upper_intermediate, key: Eb, meter: 4/4, length: long); A Sleepin' Bee by Harold Arlen, Truman Capote (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 4/4, length: medium); Afro Blue by Mongo Santamaria (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 3/4, length: long); Air Mail Special by Benny Goodman, Charlie Christian (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 4/4, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "q45Ul5d3GA8",
+      "vRB0IZ6zQ_w",
+      "e41IyhJVCJ8",
+      "YbE7jf_Hp5w",
+      "rN0ww1OzEoY"
+    ]
+  },
+  {
+    "query": "Necesito una canción pop, R&B o de musical, de longitud media o larga, con letra y dificultad intermedia o intermedia alta",
+    "query_type": "hybrid_constraints",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: (You Make Me Feel Like) A Natural Woman by Gerry Goffin, Carole King, Jerry Wexler (genre: R&B, difficulty: intermediate, key: A, meter: 3/4, length: medium); A Little Bit More by Bobby Gosh (genre: Pop, difficulty: intermediate, key: A, meter: 4/4, length: long); A Sweet Old Fashioned Girl by Bob Merrill (genre: Pop, difficulty: intermediate, key: Bb, meter: 4/4, length: long); A Wonderful Guy by Richard Rodgers, Oscar Hammerstein II (genre: Pop, difficulty: upper_intermediate, key: D, meter: 3/4, length: long); All I Do Is Dream Of You by Nacio Herb Brown, Arthur Freed (genre: Pop, difficulty: upper_intermediate, key: C, meter: 4/4, length: long); All I Want For Christmas Is You by Mariah Carey, Walter Afanasieff (genre: Pop, difficulty: upper_intermediate, key: G, meter: 4/4, length: long). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "KQXY8zwQgmc",
+      "BGGW046f4RE",
+      "j911ZyketGI",
+      "d7APZK6gi0Q",
+      "xdRIDS6UmYU",
+      "aAkMkVFwAoo"
+    ]
+  },
+  {
+    "query": "Recommend something that is not country or pop, with a calm jazz atmosphere",
+    "query_type": "negative_constraints",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Lovely Way To Spend An Evening by Jimmy McHugh, Harold Adamson (genre: Jazz, difficulty: intermediate, key: F, meter: 4/4, length: medium); A Kiss To Build A Dream On by Harry Ruby, Oscar Hammerstein II, Bert Kalmar (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: medium); A FOGGY DAY by George Gershwin, Ira Gershwin (genre: Jazz, difficulty: upper_intermediate, key: F, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "6U2YMHY6WNc",
+      "fHjZQb-kGek",
+      "IfpzUTjBM88"
+    ]
+  },
+  {
+    "query": "Find a piece without lyrics for instrumental jazz study",
+    "query_type": "negative_constraints",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: Afro Blue by Mongo Santamaria (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 3/4, length: long); Air Mail Special by Benny Goodman, Charlie Christian (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 4/4, length: short); All Blues by Miles Davis (genre: Jazz, difficulty: intermediate, key: C, meter: 6/8, length: short). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "YbE7jf_Hp5w",
+      "rN0ww1OzEoY",
+      "-488UORrfJ0"
+    ]
+  },
+  {
+    "query": "Recommend a song for class that is not too difficult and has lyrics",
+    "query_type": "negative_constraints",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: (There'll be) Peace in the Valley by Thomas A. Dorsey (genre: Religious, difficulty: easy, key: C, meter: 3/4, length: medium); A Teenager in Love by Doc Pomus, Mort Shuman (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short); Achy Breaky Heart by Don von Tress (genre: Country, difficulty: easy, key: A, meter: 4/4, length: medium); Act Naturally by Johnny Russell, Vonnie Morrison (genre: Country, difficulty: easy, key: G, meter: 2/2, length: medium); A World Of Our Own by Tom Springfield (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); All I Have To Offer You Is Me by Dallas Frazier, Al Owens (genre: Country, difficulty: easy, key: F, meter: 4/4, length: medium); All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "7TUFoHrqI0Q",
+      "1fgnEDi7bq0",
+      "QOn24oRtJMQ",
+      "GpBEBV1wkq4",
+      "PSxwqBJLU8A",
+      "X1kwFJVAH94",
+      "TSpiwK5fig0"
+    ]
+  },
+  {
+    "query": "Quiero una partitura que no sea ni country ni pop y tenga ambiente de jazz tranquilo",
+    "query_type": "negative_constraints",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: A Lovely Way To Spend An Evening by Jimmy McHugh, Harold Adamson (genre: Jazz, difficulty: intermediate, key: F, meter: 4/4, length: medium); A Kiss To Build A Dream On by Harry Ruby, Oscar Hammerstein II, Bert Kalmar (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: medium); A FOGGY DAY by George Gershwin, Ira Gershwin (genre: Jazz, difficulty: upper_intermediate, key: F, meter: 4/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "6U2YMHY6WNc",
+      "fHjZQb-kGek",
+      "IfpzUTjBM88"
+    ]
+  },
+  {
+    "query": "Busco una pieza sin letra para estudiar jazz instrumental",
+    "query_type": "negative_constraints",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: Afro Blue by Mongo Santamaria (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 3/4, length: long); Air Mail Special by Benny Goodman, Charlie Christian (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 4/4, length: short); All Blues by Miles Davis (genre: Jazz, difficulty: intermediate, key: C, meter: 6/8, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "YbE7jf_Hp5w",
+      "rN0ww1OzEoY",
+      "-488UORrfJ0"
+    ]
+  },
+  {
+    "query": "Recomiéndame una canción para clase que no sea muy difícil y tenga letra",
+    "query_type": "negative_constraints",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: (There'll be) Peace in the Valley by Thomas A. Dorsey (genre: Religious, difficulty: easy, key: C, meter: 3/4, length: medium); A Teenager in Love by Doc Pomus, Mort Shuman (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short); Achy Breaky Heart by Don von Tress (genre: Country, difficulty: easy, key: A, meter: 4/4, length: medium); Act Naturally by Johnny Russell, Vonnie Morrison (genre: Country, difficulty: easy, key: G, meter: 2/2, length: medium); A World Of Our Own by Tom Springfield (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); All I Have To Offer You Is Me by Dallas Frazier, Al Owens (genre: Country, difficulty: easy, key: F, meter: 4/4, length: medium); All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "7TUFoHrqI0Q",
+      "1fgnEDi7bq0",
+      "QOn24oRtJMQ",
+      "GpBEBV1wkq4",
+      "PSxwqBJLU8A",
+      "X1kwFJVAH94",
+      "TSpiwK5fig0"
+    ]
+  },
+  {
+    "query": "Find melodic pieces that could work well for violin practice",
+    "query_type": "instrument_or_arrangement",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Little Night Music by Stephen Sondheim (genre: Classical, difficulty: upper_intermediate, key: Db, meter: 3/4, length: medium); A Wonderful Guy by Richard Rodgers, Oscar Hammerstein II (genre: Pop, difficulty: upper_intermediate, key: D, meter: 3/4, length: long); All I ask of you by Andrew Lloyd Webber, Charles Hart (genre: Classical, difficulty: upper_intermediate, key: Db, meter: 4/4, length: long); AL DI LA by C. Donida, Mogol, Ervin Drake (genre: Pop, difficulty: intermediate, key: Bb, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "kd4qV8UaKJU",
+      "d7APZK6gi0Q",
+      "yfPLh_6ckzI",
+      "GxwW_kNhPSk"
+    ]
+  },
+  {
+    "query": "Recommend simple songs that could be played with basic guitar chords",
+    "query_type": "instrument_or_arrangement",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); A Teenager in Love by Doc Pomus, Mort Shuman (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short); A World Of Our Own by Tom Springfield (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); Achy Breaky Heart by Don von Tress (genre: Country, difficulty: easy, key: A, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "TSpiwK5fig0",
+      "1fgnEDi7bq0",
+      "PSxwqBJLU8A",
+      "QOn24oRtJMQ"
+    ]
+  },
+  {
+    "query": "Find instrumental jazz pieces suitable for a small combo arrangement",
+    "query_type": "instrument_or_arrangement",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: All Blues by Miles Davis (genre: Jazz, difficulty: intermediate, key: C, meter: 6/8, length: short); Afro Blue by Mongo Santamaria (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 3/4, length: long); Air Mail Special by Benny Goodman, Charlie Christian (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 4/4, length: short). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "-488UORrfJ0",
+      "YbE7jf_Hp5w",
+      "rN0ww1OzEoY"
+    ]
+  },
+  {
+    "query": "Quiero piezas melódicas que puedan funcionar bien para practicar violín",
+    "query_type": "instrument_or_arrangement",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: A Little Night Music by Stephen Sondheim (genre: Classical, difficulty: upper_intermediate, key: Db, meter: 3/4, length: medium); A Wonderful Guy by Richard Rodgers, Oscar Hammerstein II (genre: Pop, difficulty: upper_intermediate, key: D, meter: 3/4, length: long); All I ask of you by Andrew Lloyd Webber, Charles Hart (genre: Classical, difficulty: upper_intermediate, key: Db, meter: 4/4, length: long); AL DI LA by C. Donida, Mogol, Ervin Drake (genre: Pop, difficulty: intermediate, key: Bb, meter: 4/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "kd4qV8UaKJU",
+      "d7APZK6gi0Q",
+      "yfPLh_6ckzI",
+      "GxwW_kNhPSk"
+    ]
+  },
+  {
+    "query": "Busco canciones sencillas que se puedan tocar con acordes básicos de guitarra",
+    "query_type": "instrument_or_arrangement",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); A Teenager in Love by Doc Pomus, Mort Shuman (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short); A World Of Our Own by Tom Springfield (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); Achy Breaky Heart by Don von Tress (genre: Country, difficulty: easy, key: A, meter: 4/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "TSpiwK5fig0",
+      "1fgnEDi7bq0",
+      "PSxwqBJLU8A",
+      "QOn24oRtJMQ"
+    ]
+  },
+  {
+    "query": "Necesito jazz instrumental adaptable a un pequeño combo",
+    "query_type": "instrument_or_arrangement",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: All Blues by Miles Davis (genre: Jazz, difficulty: intermediate, key: C, meter: 6/8, length: short); Afro Blue by Mongo Santamaria (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 3/4, length: long); Air Mail Special by Benny Goodman, Charlie Christian (genre: Jazz, difficulty: upper_intermediate, key: Ab, meter: 4/4, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "-488UORrfJ0",
+      "YbE7jf_Hp5w",
+      "rN0ww1OzEoY"
+    ]
+  },
+  {
+    "query": "Recommend several romantic jazz standards for dinner music",
+    "query_type": "broad_recommendation",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Lovely Way To Spend An Evening by Jimmy McHugh, Harold Adamson (genre: Jazz, difficulty: intermediate, key: F, meter: 4/4, length: medium); A Kiss To Build A Dream On by Harry Ruby, Oscar Hammerstein II, Bert Kalmar (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: medium); A Ship Without A Sail by Richard Rodgers, Lorenz Hart (genre: Jazz, difficulty: upper_intermediate, key: Eb, meter: 4/4, length: long); A Sunday Kind Of Love by Anita Leonard, Barbara Belle, Louis Prima, Stan Rhodes (genre: Jazz, difficulty: upper_intermediate, key: F, meter: 2/2, length: medium); A Garden In The Rain by Carroll Gibbons, James Dyrenforth (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: short). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "6U2YMHY6WNc",
+      "fHjZQb-kGek",
+      "vRB0IZ6zQ_w",
+      "kl0DehwApzE",
+      "ycFF3kSkiIE"
+    ]
+  },
+  {
+    "query": "Find a few easy songs with lyrics for a classroom singing activity",
+    "query_type": "broad_recommendation",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: (There'll be) Peace in the Valley by Thomas A. Dorsey (genre: Religious, difficulty: easy, key: C, meter: 3/4, length: medium); A Teenager in Love by Doc Pomus, Mort Shuman (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short); Achy Breaky Heart by Don von Tress (genre: Country, difficulty: easy, key: A, meter: 4/4, length: medium); A World Of Our Own by Tom Springfield (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "7TUFoHrqI0Q",
+      "1fgnEDi7bq0",
+      "QOn24oRtJMQ",
+      "PSxwqBJLU8A",
+      "TSpiwK5fig0"
+    ]
+  },
+  {
+    "query": "Recommend celebratory pop or soul songs for a wedding reception",
+    "query_type": "broad_recommendation",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: Ain't No Mountain High Enough by Nickolas Ashford, Valerie Simpson (genre: Pop, difficulty: upper_intermediate, key: D, meter: 4/4, length: medium); (You Make Me Feel Like) A Natural Woman by Gerry Goffin, Carole King, Jerry Wexler (genre: R&B, difficulty: intermediate, key: A, meter: 3/4, length: medium); All I Want For Christmas Is You by Mariah Carey, Walter Afanasieff (genre: Pop, difficulty: upper_intermediate, key: G, meter: 4/4, length: long). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "ABfQuZqq8wg",
+      "KQXY8zwQgmc",
+      "aAkMkVFwAoo"
+    ]
+  },
+  {
+    "query": "Recomiéndame varios estándares de jazz románticos para música de cena",
+    "query_type": "broad_recommendation",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: A Lovely Way To Spend An Evening by Jimmy McHugh, Harold Adamson (genre: Jazz, difficulty: intermediate, key: F, meter: 4/4, length: medium); A Kiss To Build A Dream On by Harry Ruby, Oscar Hammerstein II, Bert Kalmar (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: medium); A Ship Without A Sail by Richard Rodgers, Lorenz Hart (genre: Jazz, difficulty: upper_intermediate, key: Eb, meter: 4/4, length: long); A Sunday Kind Of Love by Anita Leonard, Barbara Belle, Louis Prima, Stan Rhodes (genre: Jazz, difficulty: upper_intermediate, key: F, meter: 2/2, length: medium); A Garden In The Rain by Carroll Gibbons, James Dyrenforth (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "6U2YMHY6WNc",
+      "fHjZQb-kGek",
+      "vRB0IZ6zQ_w",
+      "kl0DehwApzE",
+      "ycFF3kSkiIE"
+    ]
+  },
+  {
+    "query": "Dame algunas canciones fáciles con letra para cantar en clase",
+    "query_type": "broad_recommendation",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: (There'll be) Peace in the Valley by Thomas A. Dorsey (genre: Religious, difficulty: easy, key: C, meter: 3/4, length: medium); A Teenager in Love by Doc Pomus, Mort Shuman (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short); Achy Breaky Heart by Don von Tress (genre: Country, difficulty: easy, key: A, meter: 4/4, length: medium); A World Of Our Own by Tom Springfield (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "7TUFoHrqI0Q",
+      "1fgnEDi7bq0",
+      "QOn24oRtJMQ",
+      "PSxwqBJLU8A",
+      "TSpiwK5fig0"
+    ]
+  },
+  {
+    "query": "Busco canciones pop o soul celebratorias para una boda",
+    "query_type": "broad_recommendation",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: Ain't No Mountain High Enough by Nickolas Ashford, Valerie Simpson (genre: Pop, difficulty: upper_intermediate, key: D, meter: 4/4, length: medium); (You Make Me Feel Like) A Natural Woman by Gerry Goffin, Carole King, Jerry Wexler (genre: R&B, difficulty: intermediate, key: A, meter: 3/4, length: medium); All I Want For Christmas Is You by Mariah Carey, Walter Afanasieff (genre: Pop, difficulty: upper_intermediate, key: G, meter: 4/4, length: long). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "ABfQuZqq8wg",
+      "KQXY8zwQgmc",
+      "aAkMkVFwAoo"
+    ]
+  },
+  {
+    "query": "Find Miles Davis's All Blues",
+    "query_type": "exact_lookup",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: All Blues by Miles Davis (genre: Jazz, difficulty: intermediate, key: C, meter: 6/8, length: short). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "-488UORrfJ0"
+    ]
+  },
+  {
+    "query": "Find Mariah Carey's All I Want For Christmas Is You",
+    "query_type": "exact_lookup",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: All I Want For Christmas Is You by Mariah Carey, Walter Afanasieff (genre: Pop, difficulty: upper_intermediate, key: G, meter: 4/4, length: long). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "aAkMkVFwAoo"
+    ]
+  },
+  {
+    "query": "Find Otis Redding's song about sitting on the dock of the bay",
+    "query_type": "exact_lookup",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: (Sittin' On) The Dock of the Bay by Otis Redding, Steve Cropper (genre: R&B, difficulty: intermediate, key: G, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "rTVjnBo96Ug"
+    ]
+  },
+  {
+    "query": "Busca All Blues de Miles Davis",
+    "query_type": "exact_lookup",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: All Blues by Miles Davis (genre: Jazz, difficulty: intermediate, key: C, meter: 6/8, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "-488UORrfJ0"
+    ]
+  },
+  {
+    "query": "Busca All I Want For Christmas Is You de Mariah Carey",
+    "query_type": "exact_lookup",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: All I Want For Christmas Is You by Mariah Carey, Walter Afanasieff (genre: Pop, difficulty: upper_intermediate, key: G, meter: 4/4, length: long). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "aAkMkVFwAoo"
+    ]
+  },
+  {
+    "query": "Encuentra la canción de Otis Redding sobre sentarse en el muelle",
+    "query_type": "exact_lookup",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: (Sittin' On) The Dock of the Bay by Otis Redding, Steve Cropper (genre: R&B, difficulty: intermediate, key: G, meter: 4/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "rTVjnBo96Ug"
+    ]
+  },
+  {
+    "query": "I want something beautiful but not too hard for a quiet evening",
+    "query_type": "ambiguous_or_soft_query",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: A Lovely Way To Spend An Evening by Jimmy McHugh, Harold Adamson (genre: Jazz, difficulty: intermediate, key: F, meter: 4/4, length: medium); A Kiss To Build A Dream On by Harry Ruby, Oscar Hammerstein II, Bert Kalmar (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: medium); A World Of Our Own by Tom Springfield (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); A Garden In The Rain by Carroll Gibbons, James Dyrenforth (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: short). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "6U2YMHY6WNc",
+      "fHjZQb-kGek",
+      "PSxwqBJLU8A",
+      "ycFF3kSkiIE"
+    ]
+  },
+  {
+    "query": "Recommend something upbeat and easy for people to enjoy together",
+    "query_type": "ambiguous_or_soft_query",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); Achy Breaky Heart by Don von Tress (genre: Country, difficulty: easy, key: A, meter: 4/4, length: medium); A Teenager in Love by Doc Pomus, Mort Shuman (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short); Ai Se Eu Te Pego by Aline da Fonseca, Amanda Teixeira, Antonio Cerqueira, Karine Vinagre, Sharon Arcoverde (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "TSpiwK5fig0",
+      "QOn24oRtJMQ",
+      "1fgnEDi7bq0",
+      "hcm55lU9knw"
+    ]
+  },
+  {
+    "query": "Find something nostalgic but still warm and accessible",
+    "query_type": "ambiguous_or_soft_query",
+    "language": "en",
+    "reference_answer": "A good answer should recommend at least one of these pieces: (Now And Then There's) A Fool Such As I by Bill Trader (genre: Pop, difficulty: intermediate, key: C, meter: 4/4, length: medium); (Remember Me) I'm The One Who Loves You by Stuart Hamblen (genre: Country, difficulty: intermediate, key: F, meter: 4/4, length: medium); (There's) Always Something There To Remind Me by Burt Bacharach, Hal David (genre: Pop, difficulty: intermediate, key: C, meter: 2/2, length: medium); A Tree in the Meadow by Billy Reid (genre: Folk, difficulty: intermediate, key: C, meter: 4/4, length: medium). The justification should connect the recommendation to the query, using relevant information available in the context such as genre, difficulty, key, meter, atmosphere, musical use case, or structural features. It should also avoid recommending pieces that contradict the explicit constraints in the query.",
+    "relevant_ids": [
+      "-unOfZiTM_0",
+      "5aXZNSzUkQA",
+      "lVrELhxOFnM",
+      "w7zn1r_bvaU"
+    ]
+  },
+  {
+    "query": "Quiero algo bonito pero no muy difícil para una tarde tranquila",
+    "query_type": "ambiguous_or_soft_query",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: A Lovely Way To Spend An Evening by Jimmy McHugh, Harold Adamson (genre: Jazz, difficulty: intermediate, key: F, meter: 4/4, length: medium); A Kiss To Build A Dream On by Harry Ruby, Oscar Hammerstein II, Bert Kalmar (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: medium); A World Of Our Own by Tom Springfield (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); A Garden In The Rain by Carroll Gibbons, James Dyrenforth (genre: Jazz, difficulty: intermediate, key: C, meter: 4/4, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "6U2YMHY6WNc",
+      "fHjZQb-kGek",
+      "PSxwqBJLU8A",
+      "ycFF3kSkiIE"
+    ]
+  },
+  {
+    "query": "Busco algo animado y fácil para disfrutar en grupo",
+    "query_type": "ambiguous_or_soft_query",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: All My Loving by John Lennon, Paul McCartney (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: medium); Achy Breaky Heart by Don von Tress (genre: Country, difficulty: easy, key: A, meter: 4/4, length: medium); A Teenager in Love by Doc Pomus, Mort Shuman (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short); Ai Se Eu Te Pego by Aline da Fonseca, Amanda Teixeira, Antonio Cerqueira, Karine Vinagre, Sharon Arcoverde (genre: Pop, difficulty: easy, key: C, meter: 4/4, length: short). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "TSpiwK5fig0",
+      "QOn24oRtJMQ",
+      "1fgnEDi7bq0",
+      "hcm55lU9knw"
+    ]
+  },
+  {
+    "query": "Necesito algo nostálgico pero cálido y accesible",
+    "query_type": "ambiguous_or_soft_query",
+    "language": "es",
+    "reference_answer": "Una buena respuesta debería recomendar al menos una de estas piezas: (Now And Then There's) A Fool Such As I by Bill Trader (genre: Pop, difficulty: intermediate, key: C, meter: 4/4, length: medium); (Remember Me) I'm The One Who Loves You by Stuart Hamblen (genre: Country, difficulty: intermediate, key: F, meter: 4/4, length: medium); (There's) Always Something There To Remind Me by Burt Bacharach, Hal David (genre: Pop, difficulty: intermediate, key: C, meter: 2/2, length: medium); A Tree in the Meadow by Billy Reid (genre: Folk, difficulty: intermediate, key: C, meter: 4/4, length: medium). La justificación debe conectar la recomendación con la consulta, mencionando los aspectos relevantes disponibles en el contexto, como género, dificultad, tonalidad, compás, ambiente, uso musical o rasgos estructurales. También debería evitar recomendar piezas que contradigan las restricciones explícitas de la consulta.",
+    "relevant_ids": [
+      "-unOfZiTM_0",
+      "5aXZNSzUkQA",
+      "lVrELhxOFnM",
+      "w7zn1r_bvaU"
+    ]
+  }
+]
